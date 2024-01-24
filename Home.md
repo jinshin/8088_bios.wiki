@@ -1,4 +1,4 @@
-Book8088 BIOS is fork of [8088_bios](https://github.com/skiselev/8088_bios) with changes and additions aimed at Book8088.
+[Book8088 BIOS](https://github.com/jinshin/8088_bios/releases) is a fork of [8088_bios](https://github.com/skiselev/8088_bios) with changes and additions aimed at Book8088.
 
 Short intro - it's started with 3-Demon game :), it displayed garbled sprites and after reversing the code i found the problem and submitted the [suggestion](https://github.com/skiselev/8088_bios/issues/44) to Sergey, meanwhile i've successfully built and flashed BIOS with the [timer interrupt fix and Turbo Basic fix](https://github.com/jinshin/Book8088/commit/7ea989d202c1a85f9b423cd315b58a699aa15c0e). I had several thing in mind for BIOS too, so here they are, in order of appearance :)
 
