@@ -28,10 +28,11 @@ It's used for BIOS settings now.
 
 * BIOS settings support. 
 
+Supported settings: floppy type, boot sound ROM scan, memory test, USB floppy emulation
 Saving done using boot sector of CF card. I made checks to not destroy it :)
 To enter setup - press F1 before memory test completes.
 A bit about setting floppy: floppy setup logic may seem somewhat strange, as as i wanted not to change original code much.
-Floppy emulation is auto-on if floppy 0 (A) is set to None and flash drive is present on boot and contains a bootable floppy image.
+Floppy emulation is auto-on if floppy 0 (A) is set to None (that's default) and flash drive is present on boot and contains a bootable floppy image.
 If it's set to some value - original int 13h will work, trying to use real floppy controller.
 If you set floppy emulation to "enforced" - emulation will always be on for drive 0 (A), regardless of drive presence - disk type will be returned from settings, if drive type set to "None" - 1.44.
 
